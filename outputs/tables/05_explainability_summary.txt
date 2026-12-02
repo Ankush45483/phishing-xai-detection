@@ -1,0 +1,35 @@
+A (all features): explained model = Gradient Boosting; SHAP 0.53 ms/record
+   top-5 features: URLSimilarityIndex, LineOfCode, IsHTTPS, NoOfExternalRef, NoOfImage
+   top feature share of total |SHAP|: 77.5%
+B (no URLSimilarityIndex): explained model = Gradient Boosting; SHAP 0.20 ms/record
+   top-5 features: LineOfCode, NoOfSelfRef, IsHTTPS, NoOfImage, NoOfOtherSpecialCharsInURL
+   top feature share of total |SHAP|: 18.8%
+C (URL-only): explained model = Gradient Boosting; SHAP 1.57 ms/record
+   top-5 features: IsHTTPS, NoOfOtherSpecialCharsInURL, LetterRatioInURL, DomainLength, URLLength
+   top feature share of total |SHAP|: 29.7%
+D (URL-only, no IsHTTPS): explained model = Gradient Boosting; SHAP 0.79 ms/record
+   top-5 features: LetterRatioInURL, DomainLength, SpacialCharRatioInURL, URLLength, NoOfDegitsInURL
+   top feature share of total |SHAP|: 29.1%
+
+LIME case studies on set C (Gradient Boosting):
+  correct_phishing: test row 0, true=phishing, P(phishing)=1.000
+     DomainLength > 24.00                          -0.314
+     ObfuscationRatio <= 0.00                      +0.218
+     LetterRatioInURL <= 0.43                      -0.194
+     NoOfObfuscatedChar <= 0.00                    +0.181
+     URLLength > 34.00                             +0.113
+  correct_legitimate: test row 1, true=legitimate, P(phishing)=0.001
+     ObfuscationRatio <= 0.00                      -0.257
+     LetterRatioInURL <= 0.43                      -0.218
+     NoOfAmpersandInURL <= 0.00                    +0.160
+     IsDomainIP <= 0.00                            -0.151
+     NoOfOtherSpecialCharsInURL <= 1.00            -0.149
+  misclassified: test row 307, true=phishing, P(phishing)=0.002
+     NoOfOtherSpecialCharsInURL <= 1.00            -0.167
+     NoOfObfuscatedChar <= 0.00                    -0.135
+     ObfuscationRatio <= 0.00                      -0.102
+     NoOfDegitsInURL <= 0.00                       -0.088
+     NoOfAmpersandInURL <= 0.00                    -0.083
+
+SHAP vs LIME top-5 agreement on 100 test records (set C): mean Jaccard = 0.52 (median 0.43)
+Time per explanation: SHAP 2.3 ms, LIME 162 ms

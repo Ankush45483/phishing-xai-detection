@@ -1,0 +1,26 @@
+Removed 425 duplicate-URL rows -> 235,370 rows remain
+Single-feature (one split) 5-fold CV accuracy, top 10:
+   URLSimilarityIndex           0.9967
+   NoOfExternalRef              0.9613
+   LineOfCode                   0.9553
+   NoOfSelfRef                  0.9485
+   NoOfImage                    0.9426
+   NoOfJS                       0.9317
+   NoOfCSS                      0.9050
+   HasSocialNet                 0.8801
+   HasCopyrightInfo             0.8657
+   HasDescription               0.8303
+Rule 'URLSimilarityIndex == 100 -> legitimate' accuracy: 0.9967
+Rule 'URL starts with https://www. -> legitimate' accuracy: 0.9896
+Legitimate rows with URLSimilarityIndex == 100: 100.0%
+Phishing rows with URLSimilarityIndex == 100: 0.8%
+Legitimate URLs starting with https://www.: 100.0%
+Phishing URLs starting with https://www.: 2.4%
+Baseline results on the 20% test set:
+                  Feature set               Model  No. features  Accuracy  Precision (phishing)  Recall (phishing)  F1 (phishing)  ROC-AUC  Train time (s)
+              A: All features Logistic Regression            50    0.9999                1.0000             0.9999         0.9999   1.0000          0.4648
+              A: All features       Random Forest            50    1.0000                1.0000             1.0000         1.0000   1.0000          9.6890
+B: Without URLSimilarityIndex Logistic Regression            49    0.9992                0.9994             0.9989         0.9991   1.0000          0.5102
+B: Without URLSimilarityIndex       Random Forest            49    0.9999                1.0000             0.9998         0.9999   1.0000         17.6321
+         C: URL-only features Logistic Regression            21    0.9962                0.9994             0.9917         0.9956   0.9983          0.4039
+         C: URL-only features       Random Forest            21    0.9968                0.9980             0.9945         0.9963   0.9987          8.4160

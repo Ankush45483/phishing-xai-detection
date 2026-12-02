@@ -1,0 +1,19 @@
+== A_all ==
+Friedman test on 5-fold CV F1 of 10 models: chi2=41.37, p=4.29e-06
+Average rank (1 = best): AdaBoost 2.5, Decision Tree 2.5, Gradient Boosting 2.8, Random Forest 3.4, Extra Trees 4.0, Multi-Layer Perceptron 6.4, SVM (Linear) 7.1, Logistic Regression 7.3, K-Nearest Neighbours 9.0, Naive Bayes 10.0
+McNemar (test set) Decision Tree vs AdaBoost: only-first-correct=0, only-second-correct=0, p=1
+
+== B_no_URLSimilarityIndex ==
+Friedman test on 5-fold CV F1 of 10 models: chi2=42.47, p=2.70e-06
+Average rank (1 = best): Gradient Boosting 1.4, AdaBoost 2.4, SVM (Linear) 3.2, Random Forest 3.4, Multi-Layer Perceptron 4.6, Extra Trees 6.2, Logistic Regression 6.8, Decision Tree 8.0, K-Nearest Neighbours 9.0, Naive Bayes 10.0
+McNemar (test set) Gradient Boosting vs AdaBoost: only-first-correct=2, only-second-correct=0, p=0.5
+
+== C_url_only ==
+Friedman test on 5-fold CV F1 of 10 models: chi2=44.04, p=1.39e-06
+Average rank (1 = best): Multi-Layer Perceptron 1.0, SVM (Linear) 2.4, Gradient Boosting 2.8, Logistic Regression 4.0, Random Forest 5.0, Extra Trees 5.8, K-Nearest Neighbours 7.0, Decision Tree 8.0, AdaBoost 9.0, Naive Bayes 10.0
+McNemar (test set) Multi-Layer Perceptron vs SVM (Linear): only-first-correct=37, only-second-correct=13, p=0.000936
+
+== D_url_only_no_https ==
+Friedman test on 5-fold CV F1 of 10 models: chi2=44.74, p=1.03e-06
+Average rank (1 = best): Multi-Layer Perceptron 1.0, Gradient Boosting 2.4, Logistic Regression 2.6, SVM (Linear) 4.0, Extra Trees 5.0, Random Forest 6.0, Decision Tree 7.0, K-Nearest Neighbours 8.0, AdaBoost 9.0, Naive Bayes 10.0
+McNemar (test set) Multi-Layer Perceptron vs Gradient Boosting: only-first-correct=36, only-second-correct=10, p=0.000156

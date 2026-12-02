@@ -1,0 +1,6 @@
+Model,Step,Mean (ms),Median (ms),95th percentile (ms),Max (ms)
+Gradient Boosting,predict,4.2,3.5,5.3,52.7
+Gradient Boosting,shap,91.3,90.1,107.1,126.0
+Gradient Boosting,lime,55.7,54.9,61.9,81.9
+Multi-Layer Perceptron,predict,1.8,1.7,2.0,2.6
+Multi-Layer Perceptron,lime,48.7,48.1,52.9,57.6

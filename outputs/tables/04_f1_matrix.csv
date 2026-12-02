@@ -1,0 +1,11 @@
+Model,A: All,B: No URLSimIdx,C: URL-only,"D: URL-only, no HTTPS"
+Logistic Regression,0.9999,0.9992,0.9962,0.9961
+Decision Tree,1.0,0.9993,0.9955,0.9926
+Random Forest,1.0,0.9998,0.9964,0.9946
+SVM (Linear),1.0,0.9998,0.997,0.9961
+K-Nearest Neighbours,0.9985,0.9972,0.9959,0.9784
+Naive Bayes,0.9971,0.9867,0.9253,0.6768
+Gradient Boosting,1.0,1.0,0.997,0.997
+AdaBoost,1.0,0.9999,0.9938,0.8755
+Extra Trees,1.0,0.9996,0.9963,0.9948
+Multi-Layer Perceptron,0.9999,0.9996,0.9976,0.9976

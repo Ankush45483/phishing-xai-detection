@@ -1,0 +1,201 @@
+Feature set,Model,Fold,F1
+A_all,Logistic Regression,1,0.9999689122392514
+A_all,Logistic Regression,2,0.9997512283102183
+A_all,Logistic Regression,3,0.9999378186792688
+A_all,Logistic Regression,4,0.9998445321973819
+A_all,Logistic Regression,5,0.9998134328358209
+A_all,Decision Tree,1,1.0
+A_all,Decision Tree,2,1.0
+A_all,Decision Tree,3,1.0
+A_all,Decision Tree,4,1.0
+A_all,Decision Tree,5,0.9999689103062335
+A_all,Random Forest,1,1.0
+A_all,Random Forest,2,1.0
+A_all,Random Forest,3,1.0
+A_all,Random Forest,4,0.9999689103062335
+A_all,Random Forest,5,0.9998756296250233
+A_all,SVM (Linear),1,0.9999689122392514
+A_all,SVM (Linear),2,0.9998445321973819
+A_all,SVM (Linear),3,0.9999378186792688
+A_all,SVM (Linear),4,0.9998445321973819
+A_all,SVM (Linear),5,0.9998134328358209
+A_all,K-Nearest Neighbours,1,0.9988180404354587
+A_all,K-Nearest Neighbours,2,0.9981639956433795
+A_all,K-Nearest Neighbours,3,0.9988490372352008
+A_all,K-Nearest Neighbours,4,0.9983506052967355
+A_all,K-Nearest Neighbours,5,0.9984127478136379
+A_all,Naive Bayes,1,0.9969007624124465
+A_all,Naive Bayes,2,0.9978279756733276
+A_all,Naive Bayes,3,0.9971787319795381
+A_all,Naive Bayes,4,0.9965912612333436
+A_all,Naive Bayes,5,0.9962203358324555
+A_all,Gradient Boosting,1,1.0
+A_all,Gradient Boosting,2,1.0
+A_all,Gradient Boosting,3,1.0
+A_all,Gradient Boosting,4,1.0
+A_all,Gradient Boosting,5,0.9999378186792688
+A_all,AdaBoost,1,1.0
+A_all,AdaBoost,2,1.0
+A_all,AdaBoost,3,1.0
+A_all,AdaBoost,4,1.0
+A_all,AdaBoost,5,0.9999689103062335
+A_all,Extra Trees,1,1.0
+A_all,Extra Trees,2,0.9999067251189254
+A_all,Extra Trees,3,0.9999689103062335
+A_all,Extra Trees,4,0.9998756296250233
+A_all,Extra Trees,5,0.9999689122392514
+A_all,Multi-Layer Perceptron,1,0.9999689122392514
+A_all,Multi-Layer Perceptron,2,0.9998756296250233
+A_all,Multi-Layer Perceptron,3,0.9998445611962571
+A_all,Multi-Layer Perceptron,4,0.9998756373585375
+A_all,Multi-Layer Perceptron,5,0.9998445321973819
+B_no_URLSimilarityIndex,Logistic Regression,1,0.9993160905247451
+B_no_URLSimilarityIndex,Logistic Regression,2,0.9992847591504183
+B_no_URLSimilarityIndex,Logistic Regression,3,0.9992848925784287
+B_no_URLSimilarityIndex,Logistic Regression,4,0.9991604738658624
+B_no_URLSimilarityIndex,Logistic Regression,5,0.9995957334328451
+B_no_URLSimilarityIndex,Decision Tree,1,0.9989124017277276
+B_no_URLSimilarityIndex,Decision Tree,2,0.9986322660864159
+B_no_URLSimilarityIndex,Decision Tree,3,0.9989433774628629
+B_no_URLSimilarityIndex,Decision Tree,4,0.99878765270913
+B_no_URLSimilarityIndex,Decision Tree,5,0.9989433774628629
+B_no_URLSimilarityIndex,Random Forest,1,0.9997202275482607
+B_no_URLSimilarityIndex,Random Forest,2,0.9996890740625582
+B_no_URLSimilarityIndex,Random Forest,3,0.9998445515311675
+B_no_URLSimilarityIndex,Random Forest,4,0.9997201579552875
+B_no_URLSimilarityIndex,Random Forest,5,0.9998445418648758
+B_no_URLSimilarityIndex,SVM (Linear),1,0.999937822545545
+B_no_URLSimilarityIndex,SVM (Linear),2,0.999564649542882
+B_no_URLSimilarityIndex,SVM (Linear),3,0.9997823586108261
+B_no_URLSimilarityIndex,SVM (Linear),4,0.9998445418648758
+B_no_URLSimilarityIndex,SVM (Linear),5,0.9997512283102183
+B_no_URLSimilarityIndex,K-Nearest Neighbours,1,0.9973245395719263
+B_no_URLSimilarityIndex,K-Nearest Neighbours,2,0.9963883180770907
+B_no_URLSimilarityIndex,K-Nearest Neighbours,3,0.9978542774512548
+B_no_URLSimilarityIndex,K-Nearest Neighbours,4,0.9971981819313865
+B_no_URLSimilarityIndex,K-Nearest Neighbours,5,0.9969796045461622
+B_no_URLSimilarityIndex,Naive Bayes,1,0.9862802051789136
+B_no_URLSimilarityIndex,Naive Bayes,2,0.9874036705765838
+B_no_URLSimilarityIndex,Naive Bayes,3,0.9869728962153486
+B_no_URLSimilarityIndex,Naive Bayes,4,0.9859606899318091
+B_no_URLSimilarityIndex,Naive Bayes,5,0.9855546638681401
+B_no_URLSimilarityIndex,Gradient Boosting,1,0.9998134792340214
+B_no_URLSimilarityIndex,Gradient Boosting,2,0.9999067309187004
+B_no_URLSimilarityIndex,Gradient Boosting,3,0.9999689103062335
+B_no_URLSimilarityIndex,Gradient Boosting,4,0.9998756296250233
+B_no_URLSimilarityIndex,Gradient Boosting,5,0.9999067251189254
+B_no_URLSimilarityIndex,AdaBoost,1,0.9999067309187004
+B_no_URLSimilarityIndex,AdaBoost,2,0.9998756528226809
+B_no_URLSimilarityIndex,AdaBoost,3,0.999937822545545
+B_no_URLSimilarityIndex,AdaBoost,4,0.9998445321973819
+B_no_URLSimilarityIndex,AdaBoost,5,0.9997823315401598
+B_no_URLSimilarityIndex,Extra Trees,1,0.999471376597531
+B_no_URLSimilarityIndex,Extra Trees,2,0.9995645953847111
+B_no_URLSimilarityIndex,Extra Trees,3,0.9995024256748352
+B_no_URLSimilarityIndex,Extra Trees,4,0.9995023637720826
+B_no_URLSimilarityIndex,Extra Trees,5,0.9995957082879801
+B_no_URLSimilarityIndex,Multi-Layer Perceptron,1,0.999689112727725
+B_no_URLSimilarityIndex,Multi-Layer Perceptron,2,0.9997512283102183
+B_no_URLSimilarityIndex,Multi-Layer Perceptron,3,0.9997202275482607
+B_no_URLSimilarityIndex,Multi-Layer Perceptron,4,0.9997201231458158
+B_no_URLSimilarityIndex,Multi-Layer Perceptron,5,0.9996579070129062
+C_url_only,Logistic Regression,1,0.9961941602196157
+C_url_only,Logistic Regression,2,0.9966008669348552
+C_url_only,Logistic Regression,3,0.9967562846983968
+C_url_only,Logistic Regression,4,0.9971948634833562
+C_url_only,Logistic Regression,5,0.9965382816154685
+C_url_only,Decision Tree,1,0.9950149551345963
+C_url_only,Decision Tree,2,0.9958855432953058
+C_url_only,Decision Tree,3,0.9956356381320531
+C_url_only,Decision Tree,4,0.9957958332035751
+C_url_only,Decision Tree,5,0.995514857036068
+C_url_only,Random Forest,1,0.9963226128147594
+C_url_only,Random Forest,2,0.9962616822429906
+C_url_only,Random Forest,3,0.9965395766437011
+C_url_only,Random Forest,4,0.9968530923819909
+C_url_only,Random Forest,5,0.9962605172951076
+C_url_only,SVM (Linear),1,0.9967564870259481
+C_url_only,SVM (Linear),2,0.99738170936974
+C_url_only,SVM (Linear),3,0.9966936993137866
+C_url_only,SVM (Linear),4,0.9975379437155234
+C_url_only,SVM (Linear),5,0.9971628994544037
+C_url_only,K-Nearest Neighbours,1,0.9956026820520817
+C_url_only,K-Nearest Neighbours,2,0.9961023978048704
+C_url_only,K-Nearest Neighbours,3,0.9961341813193665
+C_url_only,K-Nearest Neighbours,4,0.9959796802443357
+C_url_only,K-Nearest Neighbours,5,0.9959150581558515
+C_url_only,Naive Bayes,1,0.924066075373405
+C_url_only,Naive Bayes,2,0.9230718501665183
+C_url_only,Naive Bayes,3,0.9243592277788759
+C_url_only,Naive Bayes,4,0.9231480258814209
+C_url_only,Naive Bayes,5,0.9237422421761521
+C_url_only,Gradient Boosting,1,0.9966649004145498
+C_url_only,Gradient Boosting,2,0.9968206470918272
+C_url_only,Gradient Boosting,3,0.9968517190860634
+C_url_only,Gradient Boosting,4,0.997289972899729
+C_url_only,Gradient Boosting,5,0.9968210434457396
+C_url_only,AdaBoost,1,0.9941086624481781
+C_url_only,AdaBoost,2,0.9940784142616718
+C_url_only,AdaBoost,3,0.9936746330975602
+C_url_only,AdaBoost,4,0.9933011372487927
+C_url_only,AdaBoost,5,0.9939836029801428
+C_url_only,Extra Trees,1,0.996103369805792
+C_url_only,Extra Trees,2,0.9962290023997258
+C_url_only,Extra Trees,3,0.9965704308785932
+C_url_only,Extra Trees,4,0.9966655240113435
+C_url_only,Extra Trees,5,0.9962595848139143
+C_url_only,Multi-Layer Perceptron,1,0.9972882835146339
+C_url_only,Multi-Layer Perceptron,2,0.9979441814104162
+C_url_only,Multi-Layer Perceptron,3,0.9976633330217778
+C_url_only,Multi-Layer Perceptron,4,0.9975706988912421
+C_url_only,Multi-Layer Perceptron,5,0.9976011713760553
+D_url_only_no_https,Logistic Regression,1,0.9963497956509532
+D_url_only_no_https,Logistic Regression,2,0.9966313162819713
+D_url_only_no_https,Logistic Regression,3,0.9964432796705354
+D_url_only_no_https,Logistic Regression,4,0.997100726377155
+D_url_only_no_https,Logistic Regression,5,0.9965376337377959
+D_url_only_no_https,Decision Tree,1,0.9922904750062174
+D_url_only_no_https,Decision Tree,2,0.9918552598856006
+D_url_only_no_https,Decision Tree,3,0.990758891066928
+D_url_only_no_https,Decision Tree,4,0.992099533437014
+D_url_only_no_https,Decision Tree,5,0.990952336535771
+D_url_only_no_https,Random Forest,1,0.9939699117244809
+D_url_only_no_https,Random Forest,2,0.9939405239116249
+D_url_only_no_https,Random Forest,3,0.994463796964419
+D_url_only_no_https,Random Forest,4,0.9943418516445937
+D_url_only_no_https,Random Forest,5,0.9941542288557214
+D_url_only_no_https,SVM (Linear),1,0.9958482909317934
+D_url_only_no_https,SVM (Linear),2,0.9964432796705354
+D_url_only_no_https,SVM (Linear),3,0.9960674157303371
+D_url_only_no_https,SVM (Linear),4,0.9967875744627764
+D_url_only_no_https,SVM (Linear),5,0.9964432796705354
+D_url_only_no_https,K-Nearest Neighbours,1,0.9742416645775883
+D_url_only_no_https,K-Nearest Neighbours,2,0.9749005107636386
+D_url_only_no_https,K-Nearest Neighbours,3,0.9740952142005896
+D_url_only_no_https,K-Nearest Neighbours,4,0.974662532493971
+D_url_only_no_https,K-Nearest Neighbours,5,0.9749303621169917
+D_url_only_no_https,Naive Bayes,1,0.6710611979166666
+D_url_only_no_https,Naive Bayes,2,0.6707326990322843
+D_url_only_no_https,Naive Bayes,3,0.6706771807170149
+D_url_only_no_https,Naive Bayes,4,0.6751623376623377
+D_url_only_no_https,Naive Bayes,5,0.6757305194805194
+D_url_only_no_https,Gradient Boosting,1,0.9965742759265026
+D_url_only_no_https,Gradient Boosting,2,0.9965430253200037
+D_url_only_no_https,Gradient Boosting,3,0.9969777223866646
+D_url_only_no_https,Gradient Boosting,4,0.9968544644803637
+D_url_only_no_https,Gradient Boosting,5,0.996822429906542
+D_url_only_no_https,AdaBoost,1,0.8749148385338602
+D_url_only_no_https,AdaBoost,2,0.8841306410082667
+D_url_only_no_https,AdaBoost,3,0.8689112972141514
+D_url_only_no_https,AdaBoost,4,0.8757340212484301
+D_url_only_no_https,AdaBoost,5,0.8733278733278733
+D_url_only_no_https,Extra Trees,1,0.9946790304010953
+D_url_only_no_https,Extra Trees,2,0.9939609015066617
+D_url_only_no_https,Extra Trees,3,0.9948647723382403
+D_url_only_no_https,Extra Trees,4,0.9945229352088131
+D_url_only_no_https,Extra Trees,5,0.9943636533491109
+D_url_only_no_https,Multi-Layer Perceptron,1,0.9974450052969402
+D_url_only_no_https,Multi-Layer Perceptron,2,0.9977879552606163
+D_url_only_no_https,Multi-Layer Perceptron,3,0.9973825252399352
+D_url_only_no_https,Multi-Layer Perceptron,4,0.9974781282107164
+D_url_only_no_https,Multi-Layer Perceptron,5,0.9976321036889332

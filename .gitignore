@@ -1,0 +1,26 @@
+# Data and trained models are large and can be recreated:
+#   python src/00_download_data.py  ->  data/
+#   python src/03_preprocessing.py and src/04_train_evaluate.py  ->  models/
+data/
+models/
+
+# Dissertation documents, notes and local copies (not project artefacts)
+*.docx
+*.pdf
+*.zip
+Meeting_Prep_Notes.md
+Rebuild/
+Recorded Build/
+Pishing/
+outputs/research_figures/
+outputs/*.txt
+# Scripts that only build the Word documents (not part of the detection system)
+src/make_*.py
+src/thesis_*.py
+src/docx_helpers.py
+src/update_word_fields.ps1
+
+# Python / tools
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,6 @@
+Raw rows: 235,795
+After removing duplicate URLs: 235,370
+Features used: 50 numeric (identifiers dropped: FILENAME, URL, Domain, TLD, Title)
+Train: 188,296 rows (42.7% phishing)
+Test:  47,074 rows (42.7% phishing)
+Feature sets: A_all (50), B_no_URLSimilarityIndex (49), C_url_only (21), D_url_only_no_https (20)

@@ -1,0 +1,24 @@
+Rows: 235,795   Columns: 56
+Text (identifier) columns: ['FILENAME', 'URL', 'Domain', 'TLD', 'Title']
+Numeric feature columns: 50
+Missing values (total): 0
+Fully duplicated rows: 0
+Rows sharing a URL with another row: 850 (425 extra copies)
+Duplicated URLs with conflicting labels: 0
+Constant (zero-variance) features: none
+Legitimate: 134,850 (57.2%)
+Phishing: 100,945 (42.8%)
+Top 10 features by |correlation| with label:
+   URLSimilarityIndex           +0.860
+   HasSocialNet                 +0.784
+   HasCopyrightInfo             +0.743
+   HasDescription               +0.690
+   IsHTTPS                      +0.609
+   DomainTitleMatchScore        +0.585
+   HasSubmitButton              +0.579
+   IsResponsive                 +0.549
+   URLTitleMatchScore           +0.539
+   SpacialCharRatioInURL        -0.534
+Feature pairs with |correlation| > 0.9: 2
+   DomainTitleMatchScore ~ URLTitleMatchScore: 0.961
+   URLLength ~ NoOfLettersInURL: 0.956
